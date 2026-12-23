@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="2800" height="2800" viewBox="0 0 2800 2800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle id="Curve" cx="1400" cy="1400" r="1400" fill="url(#paint0_linear_0_43)"/>
+<defs>
+<linearGradient id="paint0_linear_0_43" x1="1400" y1="0" x2="1400" y2="488" gradientUnits="userSpaceOnUse">
+<stop stop-color="#081A5C"/>
+<stop offset="0.161365" stop-color="#5974D6"/>
+<stop offset="1" stop-color="#F8F9FD"/>
+</linearGradient>
+</defs>
+</svg>
