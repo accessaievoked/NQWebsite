@@ -1,8 +1,8 @@
-import serviceAbTesting from '../assets/images/services/service-ab-testing.png'
+import serviceAbTesting from '../assets/images/services/service-ab-testing.webp'
 import serviceCroAnalytics from '../assets/images/services/service-cro-analytics.png'
-import serviceCroAudit from '../assets/images/services/service-cro-audit.png'
-import serviceThemeSupport from '../assets/images/services/service-theme-support.png'
-import serviceUxDesign from '../assets/images/services/service-ux-design.png'
+import serviceCroAudit from '../assets/images/services/service-cro-audit.webp'
+import serviceThemeSupport from '../assets/images/services/service-theme-support.webp'
+import serviceUxDesign from '../assets/images/services/service-ux-design.webp'
 
 export const SERVICES_PAGE_HERO = {
   eyebrow: 'Services',

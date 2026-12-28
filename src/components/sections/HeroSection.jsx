@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import heroGlowDesktop from '../../assets/illustrations/hero-glow-desktop.svg'
 import heroStoreCurve from '../../assets/illustrations/hero-store-curve.svg'
 import { HERO_DATA } from '../../data/homepage'
@@ -58,6 +58,7 @@ function ArcStoreCard({ card, compact = false }) {
         <img
           src={card.image}
           alt={card.name}
+          decoding="async"
           className={`pointer-events-none ${customCrop}`}
         />
       </div>
@@ -66,6 +67,7 @@ function ArcStoreCard({ card, compact = false }) {
 }
 
 export function HeroSection() {
+  const sectionRef = useRef(null)
   const [desktopStepDeg, setDesktopStepDeg] = useState(() =>
     getDesktopStepDeg(
       typeof window === 'undefined' ? 1280 : window.innerWidth,
@@ -93,10 +95,11 @@ export function HeroSection() {
 
     let timeoutId = 0
     let isDisposed = false
+    let isInView = true
 
     const scheduleNext = (delayMs, nextFn) => {
       window.clearTimeout(timeoutId)
-      if (!isDisposed && !document.hidden && !mediaQuery.matches) {
+      if (!isDisposed && !document.hidden && isInView && !mediaQuery.matches) {
         timeoutId = window.setTimeout(nextFn, delayMs)
       }
     }
@@ -136,27 +139,47 @@ export function HeroSection() {
       }
     }
 
+    const observer =
+      typeof IntersectionObserver !== 'undefined' && sectionRef.current
+        ? new IntersectionObserver(
+            ([entry]) => {
+              isInView = entry.isIntersecting
+              if (!isInView) {
+                window.clearTimeout(timeoutId)
+              } else if (!document.hidden && !mediaQuery.matches) {
+                scheduleNext(ORBIT_PAUSE_MS, startMove)
+              }
+            },
+            { threshold: 0 },
+          )
+        : null
+
+    if (observer && sectionRef.current) {
+      observer.observe(sectionRef.current)
+    }
+
     document.addEventListener('visibilitychange', handleVisibilityChange)
     mediaQuery.addEventListener('change', handleMotionPreferenceChange)
 
     return () => {
       isDisposed = true
       window.clearTimeout(timeoutId)
+      observer?.disconnect()
       document.removeEventListener('visibilitychange', handleVisibilityChange)
       mediaQuery.removeEventListener('change', handleMotionPreferenceChange)
     }
   }, [])
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#F8F9FD]">
+    <section ref={sectionRef} className="relative w-full overflow-hidden bg-[#F8F9FD]">
       {/* Stationary Mobile Ambient Glows matching Figma 9:1558 & 9:1925 */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-[12px] -right-[140px] h-[322px] w-[355px] rounded-full bg-[#B5DCFF]/75 blur-[75px] lg:hidden"
+        className="pointer-events-none absolute -top-[87px] -right-[215px] h-[472px] w-[505px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(181,220,255,0.72)_0%,rgba(181,220,255,0.38)_48%,rgba(181,220,255,0)_74%)] lg:hidden"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-[379px] -left-[150px] h-[220px] w-[350px] rounded-full bg-[#CFE7FF]/80 blur-[68px] lg:hidden"
+        className="pointer-events-none absolute top-[311px] -left-[218px] h-[356px] w-[486px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(207,231,255,0.78)_0%,rgba(207,231,255,0.4)_48%,rgba(207,231,255,0)_74%)] lg:hidden"
       />
 
       <img

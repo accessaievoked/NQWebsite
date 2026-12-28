@@ -35,6 +35,8 @@ function QueUniverseMark() {
       alt="Que Universe"
       width={322}
       height={163}
+      loading="lazy"
+      decoding="async"
       className="h-auto w-[116px] object-contain brightness-0 invert xl:w-[138px]"
     />
   )
@@ -47,6 +49,8 @@ function IndethnicMark() {
       alt="Indethnic"
       width={653}
       height={206}
+      loading="lazy"
+      decoding="async"
       className="h-auto w-[128px] object-contain xl:w-[148px]"
     />
   )
@@ -59,6 +63,8 @@ function ThreeSixtyMark() {
       alt="Three Sixty - Live the Leather Life"
       width={254}
       height={36}
+      loading="lazy"
+      decoding="async"
       className="h-auto w-[140px] object-contain xl:w-[162px]"
     />
   )
@@ -71,6 +77,8 @@ function HovMark() {
       alt="HØV"
       width={476}
       height={185}
+      loading="lazy"
+      decoding="async"
       className="h-auto w-[104px] object-contain xl:w-[120px]"
     />
   )
@@ -83,6 +91,8 @@ function ClauraMark() {
       alt="Claura"
       width={177}
       height={61}
+      loading="lazy"
+      decoding="async"
       className="h-auto w-[114px] object-contain xl:w-[132px]"
     />
   )
@@ -111,7 +121,7 @@ function ClientBentoCard({
       data-brand-card={name || lines?.join(' ')}
       data-brand-group={dataGroup}
       style={style}
-      className={`flex flex-col justify-between rounded-[14px] border will-change-transform lg:rounded-[16px] ${
+      className={`flex flex-col justify-between rounded-[14px] border lg:rounded-[16px] ${
         compact ? 'p-[12px]' : 'p-[16px]'
       } ${palette} ${className}`}
     >
@@ -155,7 +165,7 @@ function LogoBentoCard({
       data-brand-card={label}
       data-brand-group={dataGroup}
       style={style}
-      className={`flex items-center justify-center rounded-[12px] will-change-transform lg:rounded-[16px] ${bgClass} ${className}`}
+      className={`flex items-center justify-center rounded-[12px] lg:rounded-[16px] ${bgClass} ${className}`}
     >
       {children}
     </div>

@@ -88,11 +88,11 @@ export function TheProblemSection() {
       {/* Ambient sky-blue diagonal background wash matching Figma 1:813 / 9:1675 */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-[90px] right-[-100px] h-[322px] w-[355px] rounded-full bg-[#D7ECFF]/85 blur-[85px] lg:top-[18%] lg:right-[-8%] lg:h-[520px] lg:w-[920px] lg:blur-[110px]"
+        className="pointer-events-none absolute -top-[175px] right-[-185px] h-[492px] w-[525px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(215,236,255,0.82)_0%,rgba(215,236,255,0.42)_48%,rgba(215,236,255,0)_74%)] lg:top-[8%] lg:right-[-14%] lg:h-[740px] lg:w-[1140px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-[-80px] left-[-140px] h-[233px] w-[355px] rounded-full bg-[#E3F1FF]/90 blur-[80px] lg:bottom-[-10%] lg:left-[-8%] lg:h-[420px] lg:w-[820px] lg:blur-[100px]"
+        className="pointer-events-none absolute bottom-[-160px] left-[-220px] h-[393px] w-[515px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(227,241,255,0.88)_0%,rgba(227,241,255,0.45)_48%,rgba(227,241,255,0)_74%)] lg:bottom-[-18%] lg:left-[-14%] lg:h-[620px] lg:w-[1020px]"
       />
       {/* Soft top and bottom white feathering so ambient wash never clips with a hard horizontal seam */}
       <div

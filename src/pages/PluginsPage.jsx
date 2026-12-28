@@ -111,6 +111,7 @@ function ProductPageMock() {
           <img
             src={productMock.heroImage}
             alt={productMock.productName}
+            decoding="async"
             className="size-full object-cover object-top"
           />
         </div>
@@ -201,6 +202,7 @@ function ProductPageMock() {
               <img
                 src={productMock.heroImage}
                 alt={productMock.productName}
+                decoding="async"
                 className="size-full object-cover object-top"
               />
             </div>
@@ -317,6 +319,8 @@ function ProductPageMock() {
                     <img
                       src={look.image}
                       alt={look.alt}
+                      loading="lazy"
+                      decoding="async"
                       className="size-full object-cover"
                     />
                   </div>
@@ -348,11 +352,11 @@ export function PluginsPage() {
         {/* Mobile Ambient Glows (26:4249 Glow / sky & 26:4250 Glow / pink) */}
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute -top-[80px] -left-[120px] h-[300px] w-[380px] rounded-full bg-[radial-gradient(circle,rgba(143,191,255,0.52)_0%,rgba(220,238,255,0.32)_54%,rgba(255,255,255,0)_78%)] blur-[44px] will-change-transform lg:hidden"
+          className="animate-nq-glow pointer-events-none absolute -top-[124px] -left-[164px] h-[388px] w-[468px] rounded-full bg-[radial-gradient(circle,rgba(143,191,255,0.52)_0%,rgba(220,238,255,0.3)_48%,rgba(255,255,255,0)_74%)] lg:hidden"
         />
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute top-[520px] left-[160px] h-[320px] w-[340px] rounded-full bg-[radial-gradient(circle,rgba(232,205,255,0.52)_0%,rgba(220,235,255,0.35)_52%,rgba(255,255,255,0)_78%)] blur-[54px] will-change-transform lg:hidden"
+          className="animate-nq-glow pointer-events-none absolute top-[466px] left-[106px] h-[428px] w-[448px] rounded-full bg-[radial-gradient(circle,rgba(232,205,255,0.52)_0%,rgba(220,235,255,0.32)_48%,rgba(255,255,255,0)_74%)] lg:hidden"
         />
 
         {/* Desktop Ambient Glows */}
@@ -366,7 +370,7 @@ export function PluginsPage() {
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-[320px] right-[-120px] hidden h-[360px] w-[520px] rounded-full bg-[#e6ecff]/60 blur-[95px] lg:block"
+          className="pointer-events-none absolute top-[225px] right-[-215px] hidden h-[550px] w-[710px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(230,236,255,0.6)_0%,rgba(230,236,255,0.3)_48%,rgba(230,236,255,0)_74%)] lg:block"
         />
         <div
           aria-hidden="true"
@@ -476,6 +480,8 @@ export function PluginsPage() {
                     <img
                       src={PLUGINS_COLLECTION.wishlist.featuredImage}
                       alt={PLUGINS_COLLECTION.wishlist.featuredTitle}
+                      loading="lazy"
+                      decoding="async"
                       className="size-full object-cover object-top"
                     />
                   </div>
@@ -510,6 +516,8 @@ export function PluginsPage() {
                           <img
                             src={item.image}
                             alt={item.name}
+                            loading="lazy"
+                            decoding="async"
                             className="h-[38px] w-[30px] shrink-0 rounded-[6px] object-cover object-top lg:h-[54px] lg:w-[44px] lg:rounded-[8px]"
                           />
                           <div className="min-w-0">
@@ -602,6 +610,8 @@ export function PluginsPage() {
                         key={photo.id}
                         src={photo.image}
                         alt={photo.alt}
+                        loading="lazy"
+                        decoding="async"
                         className="size-[36px] rounded-[6px] object-cover object-top lg:size-[44px] lg:rounded-[8px]"
                       />
                     ))}
@@ -621,7 +631,7 @@ export function PluginsPage() {
           >
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -bottom-[110px] -left-[110px] h-[300px] w-[480px] rounded-full bg-[#3C9EE5]/25 blur-[80px]"
+              className="pointer-events-none absolute -bottom-[190px] -left-[190px] h-[460px] w-[640px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(60,158,229,0.24)_0%,rgba(60,158,229,0.1)_48%,rgba(60,158,229,0)_74%)]"
             />
 
             <div className="relative z-10 flex max-w-[340px] shrink-0 flex-col gap-[8px] lg:max-w-[clamp(260px,calc(35.7vw_-_178px),340px)] lg:gap-[10px]">
@@ -646,6 +656,8 @@ export function PluginsPage() {
                   <img
                     src={reel.image}
                     alt={reel.alt}
+                    loading="lazy"
+                    decoding="async"
                     className="size-full object-cover object-top"
                   />
                 </div>
@@ -782,6 +794,8 @@ export function PluginsPage() {
                               key={photoIndex}
                               src={photo}
                               alt={`${card.reviewer} photo ${photoIndex + 1}`}
+                              loading="lazy"
+                              decoding="async"
                               className="size-[44px] rounded-[8px] object-cover object-top lg:size-[52px]"
                             />
                           ))}
@@ -901,7 +915,7 @@ export function PluginsPage() {
       >
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute top-[180px] left-[120px] h-[260px] w-[360px] rounded-full bg-[#071A5E]/40 blur-[70px] will-change-transform lg:top-auto lg:right-[-80px] lg:bottom-[-140px] lg:left-auto lg:h-[340px] lg:w-[620px] lg:blur-[90px]"
+          className="animate-nq-glow pointer-events-none absolute top-[110px] left-[50px] h-[400px] w-[500px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(7,26,94,0.4)_0%,rgba(7,26,94,0.18)_48%,rgba(7,26,94,0)_74%)] lg:top-auto lg:right-[-170px] lg:bottom-[-230px] lg:left-auto lg:h-[520px] lg:w-[800px]"
         />
 
         <div className="relative z-10 mx-auto flex min-h-[357px] w-full max-w-[1440px] flex-col justify-center gap-[22px] px-[20px] py-[64px] lg:min-h-[377px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:px-[80px] lg:py-[110px]">

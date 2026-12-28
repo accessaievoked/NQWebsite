@@ -20,6 +20,7 @@ function StoreCollage() {
           <img
             src={ABOUT_HERO_DATA.collagePhotos[0].image}
             alt={ABOUT_HERO_DATA.collagePhotos[0].name}
+            decoding="async"
             className="size-full object-cover"
           />
         </div>
@@ -33,6 +34,7 @@ function StoreCollage() {
             <img
               src={ABOUT_HERO_DATA.collagePhotos[1].image}
               alt={ABOUT_HERO_DATA.collagePhotos[1].name}
+              decoding="async"
               className="size-full object-cover"
             />
           </div>
@@ -46,6 +48,7 @@ function StoreCollage() {
                 ABOUT_HERO_DATA.collagePhotos[2].image
               }
               alt={ABOUT_HERO_DATA.collagePhotos[2].name}
+              decoding="async"
               className="size-full object-cover"
             />
           </div>
@@ -75,6 +78,7 @@ function StoreCollage() {
             <img
               src={photo.image}
               alt={photo.name}
+              decoding="async"
               className="size-full object-cover"
             />
           </div>
@@ -136,7 +140,7 @@ export function AboutPage() {
         {/* Mobile Hero Glow (26:3629 — x:150, y:30, 320x280) */}
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute top-[-120px] right-[-220px] h-[900px] w-[800px] rounded-full bg-[radial-gradient(ellipse,rgba(143,191,255,0.48)_0%,rgba(220,238,255,0.38)_52%,rgba(255,255,255,0)_82%)] blur-[65px] will-change-transform lg:hidden"
+          className="animate-nq-glow pointer-events-none absolute top-[-185px] right-[-285px] h-[1030px] w-[930px] rounded-full bg-[radial-gradient(ellipse,rgba(143,191,255,0.48)_0%,rgba(220,238,255,0.36)_46%,rgba(255,255,255,0)_76%)] lg:hidden"
         />
 
         {/* Desktop Hero Glow */}

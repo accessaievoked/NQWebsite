@@ -92,15 +92,15 @@ export function CaseStudyPage() {
         {/* Mobile Hero Glows matching Figma 26:3422 & 99:7449 */}
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute -top-[50px] -right-[80px] h-[280px] w-[320px] rounded-full bg-[#AEDAF9]/65 blur-[75px] lg:hidden"
+          className="animate-nq-glow pointer-events-none absolute -top-[125px] -right-[155px] h-[430px] w-[470px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(174,218,249,0.62)_0%,rgba(174,218,249,0.3)_48%,rgba(174,218,249,0)_74%)] lg:hidden"
         />
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute bottom-[-20px] -left-[165px] h-[176px] w-[320px] rounded-full bg-[#DCEEFF]/90 blur-[70px] lg:hidden"
+          className="animate-nq-glow pointer-events-none absolute bottom-[-90px] -left-[235px] h-[316px] w-[460px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(220,238,255,0.88)_0%,rgba(220,238,255,0.44)_48%,rgba(220,238,255,0)_74%)] lg:hidden"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-[160px] left-1/2 hidden h-[420px] w-[900px] -translate-x-1/2 rounded-full bg-[#AEDAF9]/55 blur-[90px] lg:block"
+          className="pointer-events-none absolute -top-[250px] left-1/2 hidden h-[600px] w-[1080px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(174,218,249,0.52)_0%,rgba(174,218,249,0.24)_48%,rgba(174,218,249,0)_74%)] lg:block"
         />
 
         <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col items-center">
@@ -150,6 +150,7 @@ export function CaseStudyPage() {
               <img
                 src={study.heroCollageImage}
                 alt={`${study.brand} storefront showcase with key conversion metrics`}
+                decoding="async"
                 className="mx-auto h-auto w-full object-contain"
               />
               {study.collageOverlayChips?.length > 0 && (
@@ -194,6 +195,7 @@ export function CaseStudyPage() {
                 <img
                   src={study.heroImage}
                   alt={`${study.brand} Shopify store`}
+                  decoding="async"
                   className="size-full object-cover"
                 />
               </div>
@@ -225,6 +227,8 @@ export function CaseStudyPage() {
               <img
                 src={study.aboutImage}
                 alt={`${study.brand} UX wireframes`}
+                loading="lazy"
+                decoding="async"
                 className="h-auto w-full object-cover object-left-top lg:size-full"
               />
             )}
@@ -256,7 +260,7 @@ export function CaseStudyPage() {
           <div className="relative overflow-hidden rounded-[22px] bg-[#06154C] p-[12px] text-white lg:hidden">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-[80px] -bottom-[80px] h-[260px] w-[300px] rounded-full bg-[#2472FF]/55 blur-[70px]"
+              className="pointer-events-none absolute -right-[150px] -bottom-[150px] h-[400px] w-[440px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(36,114,255,0.52)_0%,rgba(36,114,255,0.24)_48%,rgba(36,114,255,0)_74%)]"
             />
 
             <div
@@ -268,6 +272,8 @@ export function CaseStudyPage() {
                 <img
                   src={study.challengeMobileImage || study.challengeImage}
                   alt={`${study.brand} storefront challenge showcase`}
+                  loading="lazy"
+                  decoding="async"
                   className={
                     isMiriyam
                       ? 'h-auto w-full object-contain'
@@ -394,6 +400,8 @@ export function CaseStudyPage() {
                 <img
                   src={study.challengeImage}
                   alt={`${study.brand} storefront challenge`}
+                  loading="lazy"
+                  decoding="async"
                   className="h-auto w-full object-cover"
                 />
               </div>
@@ -404,6 +412,8 @@ export function CaseStudyPage() {
                     <img
                       src={study.challengeImage}
                       alt={`${study.brand} storefront challenge`}
+                      loading="lazy"
+                      decoding="async"
                       className="size-full object-cover object-left-top"
                     />
                   )}
@@ -555,6 +565,8 @@ export function CaseStudyPage() {
                 <img
                   src={study.resultsImage}
                   alt={`${study.brand} post-pilot store results`}
+                  loading="lazy"
+                  decoding="async"
                   className="h-auto w-full object-cover"
                 />
               </div>
@@ -565,6 +577,8 @@ export function CaseStudyPage() {
                     <img
                       src={study.resultsImage}
                       alt={`${study.brand} post-pilot store results`}
+                      loading="lazy"
+                      decoding="async"
                       className="size-full object-cover object-top"
                     />
                   )}
@@ -671,6 +685,8 @@ export function CaseStudyPage() {
                     <img
                       src={opt.image}
                       alt={`${study.brand} ${opt.title}`}
+                      loading="lazy"
+                      decoding="async"
                       className={
                         isSingleOptimization
                           ? 'h-auto w-full object-contain'

@@ -1,9 +1,9 @@
-import aboutStore1 from '../assets/images/about/about-store-1.jpg'
-import aboutStore2 from '../assets/images/about/about-store-2.jpg'
-import aboutStore3 from '../assets/images/about/about-store-3.png'
-import aboutStore3Purse from '../assets/images/about/about-store-3-purse.png'
-import aboutStoryAnalytics from '../assets/images/about/about-story-analytics.png'
-import aboutStoryStore from '../assets/images/about/about-story-store.png'
+import aboutStore1 from '../assets/images/about/about-store-1.webp'
+import aboutStore2 from '../assets/images/about/about-store-2.webp'
+import aboutStore3 from '../assets/images/about/about-store-3.webp'
+import aboutStore3Purse from '../assets/images/about/about-store-3-purse.webp'
+import aboutStoryAnalytics from '../assets/images/about/about-story-analytics.webp'
+import aboutStoryStore from '../assets/images/about/about-story-store.webp'
 
 export const ABOUT_HERO_DATA = {
   headingLine1: 'We Believe Great',

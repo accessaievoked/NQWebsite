@@ -33,11 +33,11 @@ export function ServicesPage() {
         {/* Mobile Ambient Glows matching Figma 26:3131 & 99:7230 */}
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute top-[30px] -right-[110px] h-[280px] w-[320px] rounded-full bg-[#B5DCFF]/80 blur-[75px] lg:hidden"
+          className="animate-nq-glow pointer-events-none absolute -top-[45px] -right-[185px] h-[430px] w-[470px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(181,220,255,0.78)_0%,rgba(181,220,255,0.4)_48%,rgba(181,220,255,0)_74%)] lg:hidden"
         />
         <div
           aria-hidden="true"
-          className="animate-nq-glow pointer-events-none absolute top-[521px] -left-[150px] h-[148px] w-[320px] rounded-full bg-[#DCEEFF]/90 blur-[65px] lg:hidden"
+          className="animate-nq-glow pointer-events-none absolute top-[456px] -left-[215px] h-[278px] w-[450px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(220,238,255,0.88)_0%,rgba(220,238,255,0.44)_48%,rgba(220,238,255,0)_74%)] lg:hidden"
         />
 
         <img
@@ -211,6 +211,8 @@ export function ServicesPage() {
                           <img
                             src={service.image}
                             alt={service.imageAlt}
+                            loading="lazy"
+                            decoding="async"
                             className="block h-auto w-full object-contain"
                           />
                         </div>
@@ -313,6 +315,8 @@ export function ServicesPage() {
                 <img
                   src={activeService.image}
                   alt={activeService.imageAlt}
+                  loading="lazy"
+                  decoding="async"
                   className="block h-auto w-full object-contain"
                 />
               </div>

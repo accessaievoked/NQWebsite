@@ -1,11 +1,11 @@
-import storeClaura from '../assets/images/store-claura.png'
-import storeFunkForHire from '../assets/images/store-funk-for-hire.png'
-import storeHov from '../assets/images/store-hov.png'
-import storeMasculinoLatino from '../assets/images/store-masculino-latino.png'
-import storeMiriyam from '../assets/images/store-miriyam.png'
-import storeMrja from '../assets/images/store-mrja.png'
-import storeQueUniverse from '../assets/images/store-que-universe.png'
-import storeThreeSixty from '../assets/images/store-three-sixty.png'
+import storeClaura from '../assets/images/store-claura.webp'
+import storeFunkForHire from '../assets/images/store-funk-for-hire.webp'
+import storeHov from '../assets/images/store-hov.webp'
+import storeMasculinoLatino from '../assets/images/store-masculino-latino.webp'
+import storeMiriyam from '../assets/images/store-miriyam.webp'
+import storeMrja from '../assets/images/store-mrja.webp'
+import storeQueUniverse from '../assets/images/store-que-universe.webp'
+import storeThreeSixty from '../assets/images/store-three-sixty.webp'
 
 export const HERO_DATA = {
   badge: 'Shopify CRO agency for D2C brands',

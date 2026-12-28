@@ -477,11 +477,11 @@ export function WhyUsSection() {
         {/* Ambient Navy / Cobalt Glow Layers */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-[120px] -right-[100px] hidden h-[460px] w-[620px] rounded-full bg-[#1C5BE0]/65 blur-[110px] lg:block"
+          className="pointer-events-none absolute -top-[230px] -right-[210px] hidden h-[680px] w-[840px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(28,91,224,0.62)_0%,rgba(28,91,224,0.28)_48%,rgba(28,91,224,0)_74%)] lg:block"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute bottom-[-160px] left-[-120px] h-[380px] w-[520px] rounded-full bg-[#2483DF]/65 blur-[100px] lg:bg-[#0A2575]/80"
+          className="pointer-events-none absolute bottom-[-260px] left-[-220px] h-[580px] w-[720px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(36,131,223,0.62)_0%,rgba(36,131,223,0.28)_48%,rgba(36,131,223,0)_74%)] lg:bg-[radial-gradient(ellipse_at_center,rgba(10,37,117,0.78)_0%,rgba(10,37,117,0.38)_48%,rgba(10,37,117,0)_74%)]"
         />
 
         {/* Mobile Top Heading Group + Status Pill (281:413 + 279:402 — above Venn on <lg) */}

@@ -26,27 +26,26 @@ function parseRgbaLuminance(bgString) {
   return (0.299 * r + 0.587 * g + 0.114 * b) / 255
 }
 
-function isDarkSurface(target, clientY) {
+function isDarkSurface(target, clientY, finalCallEl, finalCallRect) {
   if (!(target instanceof Element)) return false
 
-  const finalCall = target.closest('#final-call')
+  if (target.closest('footer')) {
+    return true
+  }
+
   let current = target
 
   while (current && current instanceof Element) {
-    if (current.tagName === 'FOOTER') {
-      return true
+    if (current === finalCallEl) {
+      if (finalCallRect && finalCallRect.height > 0) {
+        return (clientY - finalCallRect.top) / finalCallRect.height > 0.52
+      }
+      return false
     }
 
     const lum = parseRgbaLuminance(window.getComputedStyle(current).backgroundColor)
     if (lum !== null) {
       return lum < 0.45
-    }
-
-    if (current === finalCall) {
-      const rect = finalCall.getBoundingClientRect()
-      if (rect.height > 0) {
-        return (clientY - rect.top) / rect.height > 0.52
-      }
     }
 
     current = current.parentElement
@@ -81,6 +80,64 @@ export function CursorFollower() {
     let isDark = false
     let isDisabled = false
     let rafId = 0
+    let pendingTarget = null
+    let lastCheckedTarget = null
+    let lastCheckedInFinalCall = false
+    let lastDarkResult = false
+    let lastHoverResult = false
+    let cachedFinalCallEl = null
+    let cachedFinalCallRect = null
+    let rectDirty = true
+
+    const markRectDirty = () => {
+      rectDirty = true
+    }
+
+    const getFinalCallInfo = () => {
+      if (!cachedFinalCallEl || !cachedFinalCallEl.isConnected) {
+        cachedFinalCallEl = document.getElementById('final-call')
+        rectDirty = true
+      }
+      if (cachedFinalCallEl && rectDirty) {
+        cachedFinalCallRect = cachedFinalCallEl.getBoundingClientRect()
+        rectDirty = false
+      }
+      return { el: cachedFinalCallEl, rect: cachedFinalCallRect }
+    }
+
+    const syncSurfaceState = () => {
+      const target = pendingTarget
+      if (!(target instanceof Element)) return
+
+      const inFinalCall = Boolean(target.closest('#final-call'))
+      const targetChanged = target !== lastCheckedTarget
+
+      if (targetChanged) {
+        lastCheckedTarget = target
+        lastHoverResult = Boolean(target.closest(INTERACTIVE_SELECTOR))
+      }
+
+      if (targetChanged || inFinalCall !== lastCheckedInFinalCall || inFinalCall) {
+        lastCheckedInFinalCall = inFinalCall
+        if (inFinalCall) {
+          const { el, rect } = getFinalCallInfo()
+          lastDarkResult = isDarkSurface(target, targetY, el, rect)
+        } else {
+          lastDarkResult = isDarkSurface(target, targetY, null, null)
+        }
+      }
+
+      if (
+        !isVisible ||
+        lastHoverResult !== isHovering ||
+        lastDarkResult !== isDark
+      ) {
+        isVisible = true
+        isHovering = lastHoverResult
+        isDark = lastDarkResult
+        applyVisualState()
+      }
+    }
 
     const applyVisualState = () => {
       if (!isVisible || isDisabled) {
@@ -94,6 +151,8 @@ export function CursorFollower() {
     }
 
     const animate = () => {
+      syncSurfaceState()
+
       const dx = targetX - currentX
       const dy = targetY - currentY
 
@@ -125,24 +184,13 @@ export function CursorFollower() {
 
       targetX = event.clientX
       targetY = event.clientY
+      pendingTarget = event.target
 
       if (!hasMoved) {
         hasMoved = true
         currentX = targetX
         currentY = targetY
         outer.style.transform = `translate3d(${currentX}px, ${currentY}px, 0)`
-      }
-
-      const nextHover =
-        event.target instanceof Element &&
-        Boolean(event.target.closest(INTERACTIVE_SELECTOR))
-      const nextDark = isDarkSurface(event.target, event.clientY)
-
-      if (!isVisible || nextHover !== isHovering || nextDark !== isDark) {
-        isVisible = true
-        isHovering = nextHover
-        isDark = nextDark
-        applyVisualState()
       }
 
       startLoop()
@@ -180,6 +228,8 @@ export function CursorFollower() {
 
     window.addEventListener('pointermove', handlePointerMove, { passive: true })
     window.addEventListener('pointerdown', handlePointerDown, { passive: true })
+    window.addEventListener('scroll', markRectDirty, { passive: true })
+    window.addEventListener('resize', markRectDirty, { passive: true })
     document.documentElement.addEventListener('mouseleave', handleMouseLeave)
     finePointerMq.addEventListener('change', handleEnvironmentChange)
     reducedMotionMq.addEventListener('change', handleEnvironmentChange)
@@ -188,6 +238,8 @@ export function CursorFollower() {
       if (rafId) window.cancelAnimationFrame(rafId)
       window.removeEventListener('pointermove', handlePointerMove)
       window.removeEventListener('pointerdown', handlePointerDown)
+      window.removeEventListener('scroll', markRectDirty)
+      window.removeEventListener('resize', markRectDirty)
       document.documentElement.removeEventListener('mouseleave', handleMouseLeave)
       finePointerMq.removeEventListener('change', handleEnvironmentChange)
       reducedMotionMq.removeEventListener('change', handleEnvironmentChange)
