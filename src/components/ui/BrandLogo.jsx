@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import nqLogo from '../../assets/images/logos/nq-logo.png'
 
 export function BrandLogo({ variant = 'desktop', onClick }) {
   const isCompact = variant === 'mobile' || variant === 'drawer'
@@ -7,23 +8,18 @@ export function BrandLogo({ variant = 'desktop', onClick }) {
     <Link
       to="/"
       onClick={onClick}
-      className="inline-flex shrink-0 items-center gap-[6px] no-underline"
+      aria-label="Next Quarter"
+      className="inline-flex shrink-0 items-center no-underline"
     >
-      <span
+      <img
+        src={nqLogo}
+        alt="Next Quarter"
+        width={312}
+        height={312}
         className={
           isCompact
-            ? 'font-sans text-[17px] font-semibold leading-[22px] tracking-[-0.34px] text-grey-900 whitespace-nowrap'
-            : 'font-inter text-[20px] font-semibold leading-[24px] tracking-[-0.6px] text-grey-900 whitespace-nowrap'
-        }
-      >
-        Next Quarter
-      </span>
-      <span
-        aria-hidden="true"
-        className={
-          isCompact
-            ? 'size-[7px] shrink-0 rounded-[4px] bg-navy-800'
-            : 'size-[9px] shrink-0 rounded-[5px] border border-navy-800/50 bg-navy-500'
+            ? 'size-[36px] rounded-[8px] object-cover'
+            : 'size-[40px] rounded-[9px] object-cover'
         }
       />
     </Link>

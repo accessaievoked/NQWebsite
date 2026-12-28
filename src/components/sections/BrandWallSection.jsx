@@ -1,4 +1,9 @@
 import { useEffect, useState } from 'react'
+import clauraLogo from '../../assets/images/logos/claura-logo.png'
+import hovLogo from '../../assets/images/logos/hov-logo.png'
+import indethnicLogo from '../../assets/images/logos/indethnic-logo.png'
+import queUniverseLogo from '../../assets/images/logos/que-universe-logo.png'
+import threeSixtyLogo from '../../assets/images/logos/three-sixty-logo.png'
 import { BRAND_WALL_DATA } from '../../data/homepageSections'
 
 // Reveal the brand groups in sequence, then keep the complete wall visible.
@@ -23,134 +28,63 @@ function getRevealStyle(group, step) {
   }
 }
 
-function QueUniverseMark({ compact = false }) {
+function QueUniverseMark() {
   return (
-    <div className="flex flex-col items-center gap-[4px] lg:gap-[5px]">
-      <svg
-        width={compact ? 42 : 64}
-        height={compact ? 15 : 22}
-        viewBox="0 0 64 22"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true"
-      >
-        <circle cx="10" cy="11" r="7.5" stroke="#FFFFFF" strokeWidth="1.4" />
-        <path d="M11.5 12.5L18.5 18.5" stroke="#FFFFFF" strokeWidth="1.4" />
-        <path
-          d="M25.5 3.5V12.5C25.5 16.09 28.186 18.5 31.75 18.5C35.314 18.5 38 16.09 38 12.5V3.5"
-          stroke="#FFFFFF"
-          strokeWidth="1.4"
-        />
-        <path d="M44.5 4.2H58.5" stroke="#FFFFFF" strokeWidth="1.4" />
-        <path d="M44.5 11H58.5" stroke="#FFFFFF" strokeWidth="1.4" />
-        <path d="M44.5 17.8H58.5" stroke="#FFFFFF" strokeWidth="1.4" />
-      </svg>
-      <span
-        className={`font-sans font-normal text-white/85 uppercase ${
-          compact ? 'text-[5px] tracking-[0.3em]' : 'text-[7px] tracking-[0.42em]'
-        }`}
-      >
-        UNIVERSE
-      </span>
-    </div>
+    <img
+      src={queUniverseLogo}
+      alt="Que Universe"
+      width={322}
+      height={163}
+      className="h-auto w-[116px] object-contain brightness-0 invert xl:w-[138px]"
+    />
   )
 }
 
-function IndethnicMark({ compact = false }) {
+function IndethnicMark() {
   return (
-    <div className="flex flex-col items-center gap-[2px]">
-      <span
-        className={`font-sans font-medium leading-none tracking-[-0.03em] text-grey-900 ${
-          compact ? 'text-[12.5px]' : 'text-[21px]'
-        }`}
-      >
-        Indethn
-        <span className="relative inline-block">
-          ı
-          <span
-            aria-hidden="true"
-            className={`absolute left-1/2 -translate-x-1/2 rounded-full bg-[#E11D48] ${
-              compact ? '-top-[2px] size-[3.5px]' : '-top-[3px] size-[6px]'
-            }`}
-          />
-        </span>
-        c
-      </span>
-      <svg
-        width={compact ? 54 : 92}
-        height={compact ? 7 : 10}
-        viewBox="0 0 92 10"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true"
-      >
-        <path
-          d="M3 7.8C26 3.1 62 2.4 89 6.2"
-          stroke="#E11D48"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        />
-      </svg>
-    </div>
+    <img
+      src={indethnicLogo}
+      alt="Indethnic"
+      width={653}
+      height={206}
+      className="h-auto w-[128px] object-contain xl:w-[148px]"
+    />
   )
 }
 
-function ThreeSixtyMark({ compact = false }) {
+function ThreeSixtyMark() {
   return (
-    <div className="flex flex-col items-center gap-[4px] px-[6px] text-center lg:gap-[5px] lg:px-[12px]">
-      <span
-        className={`font-serif font-medium text-[#F5EFE6] uppercase ${
-          compact
-            ? 'text-[9.5px] tracking-[0.09em]'
-            : 'text-[16px] tracking-[0.14em]'
-        }`}
-      >
-        THREE SIXTY
-      </span>
-      <span
-        className={`font-sans font-medium text-white/75 uppercase ${
-          compact
-            ? 'text-[4.5px] tracking-[0.12em]'
-            : 'text-[6.5px] tracking-[0.22em]'
-        }`}
-      >
-        LIVE THE LEATHER LIFE
-      </span>
-    </div>
+    <img
+      src={threeSixtyLogo}
+      alt="Three Sixty - Live the Leather Life"
+      width={254}
+      height={36}
+      className="h-auto w-[140px] object-contain xl:w-[162px]"
+    />
   )
 }
 
-function HovMark({ compact = false }) {
+function HovMark() {
   return (
-    <span
-      className={`font-sans font-black tracking-[-0.04em] text-grey-900 ${
-        compact ? 'text-[17px]' : 'text-[28px]'
-      }`}
-    >
-      HØV
-    </span>
+    <img
+      src={hovLogo}
+      alt="HØV"
+      width={476}
+      height={185}
+      className="h-auto w-[104px] object-contain xl:w-[120px]"
+    />
   )
 }
 
-function ClauraMark({ compact = false }) {
+function ClauraMark() {
   return (
-    <div className="relative inline-flex items-center">
-      <span
-        className={`font-serif font-bold italic leading-none tracking-[-0.03em] text-[#EA8A94] ${
-          compact ? 'text-[20px]' : 'text-[34px]'
-        }`}
-      >
-        Claura
-      </span>
-      <span
-        aria-hidden="true"
-        className={`absolute rounded-full bg-[#EA8A94] ${
-          compact
-            ? 'top-0 right-[8px] size-[3px]'
-            : 'top-[1px] right-[14px] size-[5px]'
-        }`}
-      />
-    </div>
+    <img
+      src={clauraLogo}
+      alt="Claura"
+      width={177}
+      height={61}
+      className="h-auto w-[114px] object-contain xl:w-[132px]"
+    />
   )
 }
 
