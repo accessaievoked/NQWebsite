@@ -53,9 +53,9 @@ export function ServicesPage() {
           className="pointer-events-none absolute inset-x-0 bottom-0 h-[120px] bg-gradient-to-b from-transparent to-white"
         />
 
-        <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-[40px] px-[20px] pt-[128px] pb-[32px] lg:min-h-[640px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:px-[40px] lg:pt-[144px] lg:pb-[32px]">
+        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col gap-[50px] px-[20px] pt-[142px] pb-[52px] lg:min-h-[703px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:px-[80px] lg:pt-[197px] lg:pb-[104px]">
           {/* Hero Text (12:1947 Desktop / 99:7233 Mobile) */}
-          <div className="flex w-full max-w-[660px] flex-col items-center gap-[14px] text-center lg:items-start lg:gap-[24px] lg:text-left">
+          <div className="flex w-full max-w-[660px] flex-col items-center gap-[14px] text-center lg:items-start lg:gap-[28px] lg:text-left">
             <span className="hidden font-sans text-[11px] font-medium leading-[16px] tracking-[0.72px] uppercase text-[#68738D] lg:inline-block">
               {SERVICES_PAGE_HERO.eyebrow}
             </span>
@@ -86,7 +86,7 @@ export function ServicesPage() {
           </div>
 
           {/* Results Card (12:1955 Desktop 440w / 26:3141 Mobile 362x204) */}
-          <div className="min-h-[204px] w-full rounded-[20px] bg-[#AEDAF9] p-[20px] lg:min-h-0 lg:w-[440px] lg:shrink-0 lg:rounded-[24px] lg:p-[28px]">
+          <div className="min-h-[204px] w-full rounded-[20px] bg-[#AEDAF9] px-[19px] py-[21px] lg:min-h-0 lg:w-[440px] lg:shrink-0 lg:rounded-[24px] lg:p-[29px]">
             <p className="border-b border-[#081a5c14] pb-[14px] font-sans text-[10px] font-semibold leading-[14px] tracking-[0.72px] uppercase text-[#14306B] lg:text-[11px]">
               {SERVICES_PAGE_HERO.resultsEyebrow}
             </p>
@@ -125,9 +125,9 @@ export function ServicesPage() {
       {/* 2. Section / Services Showcase (12:1971 Desktop / 26:3158 Mobile) */}
       <section
         id="services-showcase"
-        className="w-full scroll-mt-[84px] bg-white px-[20px] py-[32px] lg:scroll-mt-[100px] lg:px-[40px] lg:py-[32px]"
+        className="w-full scroll-mt-[84px] bg-white px-[20px] py-[64px] lg:scroll-mt-[100px] lg:px-[80px] lg:py-[104px]"
       >
-        <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[36px] lg:gap-[56px]">
+        <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-[28px] lg:gap-[48px]">
           {/* Section Header (12:1972 / 26:3159) */}
           <div className="mx-auto flex max-w-[715px] flex-col items-center gap-[12px] text-center lg:gap-[16px]">
             <h2 className="max-w-[320px] font-sans text-[38px] font-medium leading-[42px] tracking-[-1.52px] text-[#0B1226] lg:max-w-none lg:text-[64px] lg:leading-[72px] lg:tracking-[-2.56px]">
@@ -238,7 +238,7 @@ export function ServicesPage() {
           </div>
 
           {/* Desktop 5-Service Showcase (12:1976 / 142:9250 — 1280x600) */}
-          <div className="hidden lg:grid lg:min-h-[580px] lg:grid-cols-[440px_1fr] lg:items-start lg:gap-[32px]">
+          <div className="hidden lg:grid lg:min-h-[600px] lg:grid-cols-[440px_1fr] lg:items-start lg:gap-[32px]">
             <div
               role="tablist"
               aria-label="Services page showcase"
@@ -307,7 +307,7 @@ export function ServicesPage() {
               key={activeService.id}
               role="tabpanel"
               aria-label={activeService.title}
-              className="animate-nq-fade-up flex min-h-[560px] flex-col justify-between gap-[20px] rounded-[22px] bg-[#EBF1FF] p-[24px]"
+              className="animate-nq-fade-up flex min-h-[600px] flex-col justify-between gap-[20px] rounded-[22px] bg-[#EBF1FF] p-[24px]"
             >
               <div className="w-full overflow-hidden rounded-[14px] border border-[#081a5c0d] bg-white shadow-[0_8px_24px_-14px_rgba(8,26,92,0.14)]">
                 <img
@@ -342,8 +342,8 @@ export function ServicesPage() {
       </section>
 
       {/* 3. Section / Where to start (12:2001 Desktop / 26:3207 Mobile — Soft Sky Blue Band) */}
-      <section className="w-full overflow-x-hidden bg-[#D6EEFF] py-[56px] lg:px-[40px] lg:py-[64px]">
-        <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[24px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px]">
+      <section className="w-full overflow-x-hidden bg-[#D6EEFF] py-[60px] lg:px-[80px] lg:py-[96px]">
+        <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-[24px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px]">
           <div className="flex max-w-[360px] flex-col gap-[12px] px-[20px] lg:gap-[16px] lg:px-0">
             <span className="hidden font-sans text-[11px] font-medium tracking-[0.72px] uppercase text-[#2F6BFF] lg:inline-block">
               {SERVICES_WHERE_TO_START.eyebrow}
@@ -369,7 +369,7 @@ export function ServicesPage() {
                 key={card.id}
                 type="button"
                 onClick={() => jumpToService(card.targetServiceId)}
-                className="group flex h-[207px] w-[262px] shrink-0 cursor-pointer snap-start flex-col justify-between rounded-[20px] bg-white p-[22px] text-left transition-shadow duration-200 hover:shadow-[0_14px_30px_-14px_rgba(8,26,92,0.18)] lg:h-[260px] lg:w-auto lg:p-[26px]"
+                className="group flex h-[207px] w-[262px] shrink-0 cursor-pointer snap-start flex-col justify-between rounded-[20px] bg-white p-[22px] text-left transition-shadow duration-200 hover:shadow-[0_14px_30px_-14px_rgba(8,26,92,0.18)] lg:h-[260px] lg:w-auto lg:p-[29px]"
               >
                 <div className="flex flex-col gap-[8px]">
                   <span className="font-sans text-[10px] font-medium tracking-[0.72px] uppercase text-[#6A7690]">

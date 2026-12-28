@@ -14,8 +14,8 @@ function FooterLink({ item }) {
 
 export function Footer() {
   return (
-    <footer className="w-full overflow-hidden bg-navy-800 px-[20px] pt-[40px] lg:px-[40px] lg:pt-[56px]">
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[22px] lg:gap-[64px]">
+    <footer className="w-full overflow-hidden bg-navy-800 px-[20px] pt-[40px] lg:px-[40px] lg:pt-[72px]">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[22px] lg:gap-[96px]">
         <div className="flex w-full items-start justify-between">
           <div className="flex flex-col gap-[4px] lg:gap-[6px]">
             <p className="font-sans text-[18px] font-semibold leading-[24px] tracking-[-0.36px] text-white whitespace-nowrap lg:text-[20px] lg:leading-[26px] lg:tracking-[-0.6px]">

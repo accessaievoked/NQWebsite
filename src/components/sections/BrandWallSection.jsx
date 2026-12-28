@@ -308,7 +308,7 @@ export function BrandWallSection() {
     <section
       id="brands"
       data-brand-step={step}
-      className="w-full overflow-hidden bg-[#F8F9FD] px-[20px] py-[28px] lg:px-[40px] lg:py-[32px]"
+      className="w-full overflow-hidden bg-[#F8F9FD] px-[20px] py-[74px] lg:px-[80px] lg:pt-[40px] lg:pb-[77px]"
     >
       <div className="mx-auto w-full max-w-[1360px]">
         {/* Mobile 3x2 Brand Wall (9:1589 / 9:1212: Step 1: 2 cards -> Step 2: +2 cards -> Step 3: +2 cards -> fade out -> repeat) */}

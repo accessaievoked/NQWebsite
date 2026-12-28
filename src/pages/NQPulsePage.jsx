@@ -29,9 +29,9 @@ export function NQPulsePage() {
           className="pointer-events-none absolute inset-x-0 bottom-0 h-[140px] bg-gradient-to-b from-transparent to-white"
         />
 
-        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col gap-[36px] px-[20px] pt-[124px] pb-[32px] lg:min-h-[720px] lg:flex-row lg:items-center lg:justify-between lg:gap-[40px] lg:pl-[40px] lg:pr-0 lg:pt-[144px] lg:pb-[36px]">
+        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col gap-[36px] px-[20px] pt-[124px] pb-[48px] lg:min-h-[868px] lg:flex-row lg:items-center lg:justify-between lg:gap-[64px] lg:pl-[80px] lg:pr-0 lg:pt-[205px] lg:pb-[158px]">
           {/* Hero Text (206:11088) */}
-          <div className="flex w-full max-w-[520px] shrink-0 flex-col items-start gap-[18px] lg:gap-[24px]">
+          <div className="flex w-full max-w-[560px] shrink-0 flex-col items-start gap-[18px] lg:gap-[28px]">
             <span className="font-sans text-[12px] font-medium leading-[18px] tracking-[0.24px] text-[#2F6BFF]">
               {NQ_PULSE_HERO.eyebrow}
             </span>
@@ -80,9 +80,9 @@ export function NQPulsePage() {
       {/* 2. Section / One place for everything (206:11171 Desktop) */}
       <section
         id="what-pulse-tracks"
-        className="w-full scroll-mt-[96px] bg-white px-[20px] py-[32px] lg:px-[40px] lg:py-[36px]"
+        className="w-full scroll-mt-[96px] bg-white px-[20px] py-[48px] lg:px-[80px] lg:pt-[120px] lg:pb-[140px]"
       >
-        <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[32px] lg:gap-[48px]">
+        <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-[24px]">
           {/* Section Header (206:11172) */}
           <div className="flex flex-col justify-between gap-[14px] lg:flex-row lg:items-end">
             <h2 className="max-w-[640px] font-sans text-[36px] font-medium leading-[42px] tracking-[-1.44px] text-[#0B1226] lg:text-[58px] lg:leading-[64px] lg:tracking-[-2.32px]">
@@ -99,9 +99,9 @@ export function NQPulsePage() {
           {/* Row 1: Funnel leaks (1.47fr) + Page speed (1fr) */}
           <div className="grid grid-cols-1 gap-[24px] lg:grid-cols-[1.47fr_1fr]">
             {/* Funnel Leaks Card (206:11176) */}
-            <article className="flex flex-col justify-between gap-[20px] rounded-[24px] border border-[#EDF0F6] bg-white p-[24px] lg:p-[28px]">
-              <div className="flex flex-col gap-[6px]">
-                <h3 className="font-sans text-[24px] font-semibold leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[28px] lg:leading-[34px]">
+            <article className="flex flex-col justify-between gap-[20px] rounded-[24px] border border-[#EDF0F6] bg-white p-[24px] lg:gap-[24px] lg:p-[33px]">
+              <div className="flex flex-col gap-[8px]">
+                <h3 className="font-sans text-[24px] font-medium leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[28px] lg:leading-[34px]">
                   {PULSE_TRACKS_SECTION.funnelLeaks.title}
                 </h3>
                 <p className="font-sans text-[13px] leading-[20px] text-grey-700 lg:text-[14px] lg:leading-[22px]">
@@ -109,7 +109,7 @@ export function NQPulsePage() {
                 </p>
               </div>
 
-              <div className="flex min-h-[260px] flex-col rounded-[16px] bg-[#E3F1FD] p-[16px] lg:min-h-[290px] lg:p-[20px]">
+              <div className="flex min-h-[260px] flex-col rounded-[16px] bg-[#E3F1FD] p-[16px] lg:min-h-[330px] lg:p-[20px]">
                 <PulseInsightsTable
                   showFilter
                   activeFilter={insightsFilter}
@@ -119,9 +119,9 @@ export function NQPulsePage() {
             </article>
 
             {/* Page Speed Card (206:11206) */}
-            <article className="flex flex-col justify-between gap-[20px] rounded-[24px] border border-[#EDF0F6] bg-white p-[24px] lg:p-[28px]">
-              <div className="flex flex-col gap-[6px]">
-                <h3 className="font-sans text-[24px] font-semibold leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[28px] lg:leading-[34px]">
+            <article className="flex flex-col justify-between gap-[20px] rounded-[24px] border border-[#EDF0F6] bg-white p-[24px] lg:gap-[24px] lg:p-[33px]">
+              <div className="flex flex-col gap-[8px]">
+                <h3 className="font-sans text-[24px] font-medium leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[28px] lg:leading-[34px]">
                   {PULSE_TRACKS_SECTION.pageSpeed.title}
                 </h3>
                 <p className="font-sans text-[13px] leading-[20px] text-grey-700 lg:text-[14px] lg:leading-[22px]">
@@ -129,8 +129,8 @@ export function NQPulsePage() {
                 </p>
               </div>
 
-              <div className="flex min-h-[260px] flex-col rounded-[16px] bg-[#E3F1FD] p-[16px] lg:min-h-[290px] lg:p-[20px]">
-                <div className="flex flex-col gap-[12px] rounded-[16px] border border-[#081a5c0f] bg-white p-[18px]">
+              <div className="flex min-h-[260px] flex-col rounded-[16px] bg-[#E3F1FD] p-[16px] lg:min-h-[330px] lg:p-[20px]">
+                <div className="flex flex-col gap-[12px] rounded-[16px] border border-[#081a5c0f] bg-white p-[19px]">
                   <span className="font-sans text-[11px] font-medium leading-[15px] text-[#6A7690]">
                     {PULSE_TRACKS_SECTION.pageSpeed.cardLabel}
                   </span>
@@ -169,9 +169,9 @@ export function NQPulsePage() {
 
           {/* Row 2: Tests running (508w — right side intentionally open per Figma 206:11228) */}
           <div className="grid grid-cols-1 gap-[24px] lg:grid-cols-[1fr_1.47fr]">
-            <article className="flex flex-col justify-between gap-[20px] rounded-[24px] border border-[#EDF0F6] bg-white p-[24px] lg:p-[28px]">
-              <div className="flex flex-col gap-[6px]">
-                <h3 className="font-sans text-[24px] font-semibold leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[28px] lg:leading-[34px]">
+            <article className="flex flex-col justify-between gap-[20px] rounded-[24px] border border-[#EDF0F6] bg-white p-[24px] lg:gap-[24px] lg:p-[33px]">
+              <div className="flex flex-col gap-[8px]">
+                <h3 className="font-sans text-[24px] font-medium leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[28px] lg:leading-[34px]">
                   {PULSE_TRACKS_SECTION.testsRunning.title}
                 </h3>
                 <p className="font-sans text-[13px] leading-[20px] text-grey-700 lg:text-[14px] lg:leading-[22px]">
@@ -179,8 +179,8 @@ export function NQPulsePage() {
                 </p>
               </div>
 
-              <div className="flex min-h-[260px] flex-col rounded-[16px] bg-[#E3F1FD] p-[16px] lg:min-h-[290px] lg:p-[20px]">
-                <div className="min-h-[140px] rounded-[16px] border border-[#081a5c0f] bg-white p-[16px]">
+              <div className="flex min-h-[260px] flex-col rounded-[16px] bg-[#E3F1FD] p-[16px] lg:min-h-[330px] lg:p-[20px]">
+                <div className="min-h-[154px] rounded-[16px] border border-[#081a5c0f] bg-white p-[17px]">
                   <p className="font-sans text-[12px] font-semibold leading-[18px] text-[#0B1226]">
                     {PULSE_TRACKS_SECTION.testsRunning.cardTitle}
                   </p>

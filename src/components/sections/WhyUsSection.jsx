@@ -471,17 +471,17 @@ export function WhyUsSection() {
       id="why-us"
       data-why-stage={isMerged ? 'merged' : 'separated'}
       aria-label="Why Next Quarter"
-      className="w-full bg-white px-[12px] py-[16px] lg:px-[40px] lg:py-[24px]"
+      className="w-full bg-white px-[12px] py-[13px] lg:px-[80px] lg:pt-[39px] lg:pb-0"
     >
-      <div className="relative mx-auto flex w-full max-w-[1360px] flex-col items-center overflow-hidden rounded-[36px] bg-[#061347] px-[20px] py-[56px] lg:min-h-[680px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:rounded-[32px] lg:px-[64px] lg:py-[56px]">
+      <div className="relative mx-auto flex w-full max-w-[1280px] flex-col items-center overflow-hidden rounded-[36px] bg-[#061347] px-[20px] pt-[75px] pb-[52px] lg:min-h-[760px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:rounded-[32px] lg:px-[64px] lg:py-[56px]">
         {/* Ambient Navy / Cobalt Glow Layers */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-[120px] -right-[100px] h-[460px] w-[620px] rounded-full bg-[#1C5BE0]/65 blur-[110px]"
+          className="pointer-events-none absolute -top-[120px] -right-[100px] hidden h-[460px] w-[620px] rounded-full bg-[#1C5BE0]/65 blur-[110px] lg:block"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute bottom-[-160px] left-[-120px] h-[380px] w-[520px] rounded-full bg-[#0A2575]/80 blur-[100px]"
+          className="pointer-events-none absolute bottom-[-160px] left-[-120px] h-[380px] w-[520px] rounded-full bg-[#2483DF]/65 blur-[100px] lg:bg-[#0A2575]/80"
         />
 
         {/* Mobile Top Heading Group + Status Pill (281:413 + 279:402 — above Venn on <lg) */}
@@ -543,7 +543,7 @@ export function WhyUsSection() {
             <span className="font-sans text-[34px] font-medium tracking-[-1.36px] text-white sm:text-[42px] lg:text-[48px] lg:tracking-[-1.92px]">
               {WHY_US_DATA.headingLine2}
             </span>
-            <span className="font-serif text-[36px] font-normal italic leading-[1.1] tracking-[-0.36px] text-[#DCE7FF] sm:text-[44px] lg:text-[50px] lg:tracking-[-0.5px]">
+            <span className="font-serif text-[36px] font-normal italic leading-[1.1] tracking-[-0.36px] text-[#DCE7FF] sm:text-[44px] lg:whitespace-nowrap lg:text-[50px] lg:tracking-[-0.5px]">
               {WHY_US_DATA.headingAccent}
             </span>
           </h2>

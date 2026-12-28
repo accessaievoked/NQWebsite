@@ -12,9 +12,9 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="w-full scroll-mt-[84px] bg-white px-[20px] py-[32px] lg:scroll-mt-[100px] lg:px-[40px] lg:py-[32px]"
+      className="w-full scroll-mt-[84px] bg-white px-[20px] pt-[72px] pb-[64px] lg:scroll-mt-[100px] lg:px-[40px] lg:pt-[63px] lg:pb-[72px]"
     >
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[44px] lg:gap-[56px]">
+      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[40px] lg:gap-[71px]">
         {/* Section Header (1:871 Desktop / 9:1741 Mobile) */}
         <div className="mx-auto flex max-w-[540px] flex-col items-center gap-[12px] text-center lg:gap-[18px]">
           <h2 className="font-sans text-[40px] font-medium leading-[42px] tracking-[-1.6px] text-[#060F30] lg:text-[76px] lg:leading-[80px] lg:tracking-[-3.04px]">
@@ -168,7 +168,12 @@ export function ServicesSection() {
                   alt={activeService.imageAlt}
                   loading="lazy"
                   decoding="async"
-                  className="block h-auto w-full rounded-[14px] border border-[#081a5c0d] bg-white object-cover object-center shadow-[0_12px_32px_-16px_rgba(7,26,94,0.18)] lg:size-full lg:object-fill"
+                  className={`block h-auto w-full rounded-[14px] border border-[#081a5c0d] bg-white shadow-[0_12px_32px_-16px_rgba(7,26,94,0.18)] lg:size-full ${
+                    activeService.id === 'test' ||
+                    activeService.id === 'get-found'
+                      ? 'object-contain p-[16px]'
+                      : 'object-cover object-left-top'
+                  }`}
                 />
                 <span className="absolute top-[20px] left-[20px] z-10 inline-flex h-[36px] items-center rounded-pill bg-[#AEDAF9] px-[17px] font-sans text-[11px] font-semibold tracking-[0.6px] uppercase text-[#081A5C] shadow-[0_4px_12px_rgba(8,26,92,0.08)]">
                   {activeService.badge}

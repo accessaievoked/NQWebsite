@@ -373,7 +373,7 @@ export function PluginsPage() {
           className="pointer-events-none absolute inset-x-0 bottom-0 h-[120px] bg-gradient-to-b from-transparent to-white"
         />
 
-        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col gap-[36px] px-[20px] pt-[112px] pb-[28px] lg:min-h-[780px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:pr-0 lg:pl-[40px] lg:pt-[132px] lg:pb-[32px]">
+        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col gap-[36px] px-[20px] pt-[112px] pb-[60px] lg:min-h-[908px] lg:flex-row lg:items-center lg:justify-between lg:gap-[64px] lg:pr-0 lg:pl-[80px] lg:pt-[148px] lg:pb-[80px]">
           {/* Left Hero Copy (12:2446 Desktop / 26:4259 Mobile) */}
           <div className="flex w-full max-w-[560px] shrink-0 flex-col items-start gap-[18px] lg:gap-[28px]">
             <span className="animate-nq-fade-up font-sans text-[13px] font-medium leading-[18px] text-[#4C7FE6] lg:text-[15px] lg:leading-[20px]">
@@ -437,11 +437,11 @@ export function PluginsPage() {
       {/* 2. Section / Plugins Bento Collection (12:2554 Desktop / 26:4323 Mobile) */}
       <section
         id="plugins-collection"
-        className="w-full scroll-mt-[84px] bg-white px-[20px] py-[28px] lg:scroll-mt-[100px] lg:px-[40px] lg:py-[32px]"
+        className="w-full scroll-mt-[84px] bg-white px-[20px] pt-[72px] pb-[80px] lg:scroll-mt-[100px] lg:px-[80px] lg:pt-[120px] lg:pb-[140px]"
       >
-        <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[16px] lg:gap-[24px]">
+        <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-[16px] lg:gap-[24px]">
           {/* Section Header (12:2555 Desktop / 26:4324 Mobile) */}
-          <div className="mx-auto mb-[16px] flex max-w-[350px] flex-col items-center gap-[12px] text-center lg:mb-[32px] lg:max-w-[640px] lg:gap-[14px]">
+          <div className="mx-auto mb-0 flex max-w-[350px] flex-col items-center gap-[12px] text-center lg:mb-[32px] lg:max-w-[640px] lg:gap-[14px]">
             <h2 className="font-sans text-[37px] font-medium leading-[42px] tracking-[-1.48px] text-[#0B1226] lg:text-[62px] lg:leading-[66px] lg:tracking-[-2.48px]">
               <span className="block">{PLUGINS_COLLECTION.headingPrefix}</span>
               <em className="font-serif text-[42px] font-normal italic leading-[44px] tracking-[-0.5px] text-navy-800 lg:text-[68px] lg:leading-[68px] lg:tracking-[-0.8px]">
@@ -460,7 +460,7 @@ export function PluginsPage() {
             {/* 1. NQ Wishlist (12:2559 Desktop / 26:4327 Mobile 464px) */}
             <article className="flex flex-col justify-between gap-[22px] rounded-[24px] border border-[#e5ecf6] bg-white p-[20px] shadow-none lg:gap-[28px] lg:rounded-[28px] lg:p-[33px] lg:shadow-[0_8px_28px_rgba(8,26,92,0.03)]">
               <div className="flex flex-col gap-[8px] lg:gap-[8px]">
-                <h3 className="font-sans text-[28px] font-medium leading-[34px] tracking-[-0.56px] text-[#0B1226] lg:text-[32px] lg:leading-[38px] lg:tracking-[-0.64px]">
+                <h3 className="font-sans text-[24px] font-medium leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[32px] lg:leading-[38px] lg:tracking-[-0.64px]">
                   {PLUGINS_COLLECTION.wishlist.name}
                 </h3>
                 <p className="max-w-[380px] font-sans text-[14px] leading-[21px] text-[#5B6478] lg:text-[15px] lg:leading-[24px]">
@@ -544,7 +544,7 @@ export function PluginsPage() {
             {/* 2. NQ Review (12:2600 Desktop / 26:4365 Mobile 464px) */}
             <article className="flex flex-col justify-between gap-[22px] rounded-[24px] border border-[#e5ecf6] bg-white p-[20px] shadow-none lg:gap-[28px] lg:rounded-[28px] lg:p-[33px] lg:shadow-[0_8px_28px_rgba(8,26,92,0.03)]">
               <div className="flex flex-col gap-[8px] lg:gap-[8px]">
-                <h3 className="font-sans text-[28px] font-medium leading-[34px] tracking-[-0.56px] text-[#0B1226] lg:text-[32px] lg:leading-[38px] lg:tracking-[-0.64px]">
+                <h3 className="font-sans text-[24px] font-medium leading-[30px] tracking-[-0.48px] text-[#0B1226] lg:text-[32px] lg:leading-[38px] lg:tracking-[-0.64px]">
                   {PLUGINS_COLLECTION.review.name}
                 </h3>
                 <p className="max-w-[380px] font-sans text-[14px] leading-[21px] text-[#5B6478] lg:text-[15px] lg:leading-[24px]">
@@ -904,7 +904,7 @@ export function PluginsPage() {
           className="animate-nq-glow pointer-events-none absolute top-[180px] left-[120px] h-[260px] w-[360px] rounded-full bg-[#071A5E]/40 blur-[70px] will-change-transform lg:top-auto lg:right-[-80px] lg:bottom-[-140px] lg:left-auto lg:h-[340px] lg:w-[620px] lg:blur-[90px]"
         />
 
-        <div className="relative z-10 mx-auto flex min-h-[357px] w-full max-w-[1440px] flex-col justify-center gap-[22px] px-[20px] py-[64px] lg:min-h-[377px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:px-[80px]">
+        <div className="relative z-10 mx-auto flex min-h-[357px] w-full max-w-[1440px] flex-col justify-center gap-[22px] px-[20px] py-[64px] lg:min-h-[377px] lg:flex-row lg:items-center lg:justify-between lg:gap-[48px] lg:px-[80px] lg:py-[110px]">
           <h2 className="max-w-[640px] font-sans text-[36px] font-medium leading-[42px] tracking-[-1.44px] text-white lg:text-[62px] lg:leading-[68px] lg:tracking-[-2.48px]">
             <span>Want these on </span>
             <em className="font-serif text-[40px] font-normal italic leading-[42px] tracking-[-0.5px] lg:text-[68px] lg:leading-[68px] lg:tracking-[-0.8px]">

@@ -87,7 +87,7 @@ export function CaseStudyPage() {
           isMiriyam ? 'pt-[106px]' : 'pt-[112px]'
         } ${
           isMiriyam ? 'pb-[71px]' : 'pb-[46px]'
-        } lg:px-[40px] lg:pt-[144px] lg:pb-[40px]`}
+        } lg:px-[40px] lg:pt-[148px] lg:pb-[105px]`}
       >
         {/* Mobile Hero Glows matching Figma 26:3422 & 99:7449 */}
         <div
@@ -212,8 +212,8 @@ export function CaseStudyPage() {
       </section>
 
       {/* 2. Section / About the brand (704px Desktop / 647px Mobile — 26:3438) */}
-      <section className="w-full bg-white px-[20px] py-[32px] lg:px-[40px] lg:py-[40px]">
-        <div className="relative mx-auto flex w-full max-w-[350px] flex-col items-center lg:max-w-[1360px] lg:flex-row">
+      <section className="w-full bg-white px-[20px] pt-[49px] pb-[72px] lg:px-[80px] lg:py-[72px]">
+        <div className="relative mx-auto flex w-full max-w-[350px] flex-col items-center lg:max-w-[1280px] lg:flex-row">
           <div
             className={`w-full overflow-hidden lg:h-[560px] lg:w-[840px] lg:shrink-0 ${
               study.aboutImage
@@ -249,9 +249,9 @@ export function CaseStudyPage() {
       <section
         className={`w-full bg-white px-[12px] pt-0 ${
           isMiriyam ? 'pb-[56px]' : 'pb-[48px]'
-        } lg:px-[40px] lg:py-[40px]`}
+        } lg:px-[80px] lg:pt-[72px] lg:pb-[96px]`}
       >
-        <div className="mx-auto w-full max-w-[366px] lg:max-w-[1360px]">
+        <div className="mx-auto w-full max-w-[366px] lg:max-w-[1280px]">
           {/* Mobile Unified Dark Gradient Card (26:3446) */}
           <div className="relative overflow-hidden rounded-[22px] bg-[#06154C] p-[12px] text-white lg:hidden">
             <div
@@ -415,8 +415,8 @@ export function CaseStudyPage() {
       </section>
 
       {/* 4. Section / Results (971px Desktop / 817px Mobile — 26:3473) */}
-      <section className="w-full bg-gradient-to-b from-white via-white to-[#EAF3FF] px-[20px] py-[32px] lg:bg-none lg:bg-white lg:px-[40px] lg:py-[40px]">
-        <div className="mx-auto flex w-full max-w-[350px] flex-col gap-[22px] lg:max-w-[1360px] lg:gap-[40px]">
+      <section className="w-full bg-gradient-to-b from-white via-white to-[#EAF3FF] px-[20px] py-[56px] lg:bg-none lg:bg-white lg:px-[80px] lg:py-[76px]">
+        <div className="mx-auto flex w-full max-w-[350px] flex-col gap-[22px] lg:max-w-[1280px] lg:gap-[40px]">
           <h2 className="font-sans text-[36px] font-medium leading-[40px] tracking-[-1.2px] text-[#0B1226] lg:text-[52px] lg:leading-[60px] lg:tracking-[-1.8px]">
             30 Days{' '}
             <span className="font-serif italic font-normal text-[#081A5C]">
@@ -612,9 +612,9 @@ export function CaseStudyPage() {
       <section
         className={`w-full overflow-x-hidden bg-white ${
           isMiriyam ? 'px-[15px]' : 'px-[20px]'
-        } py-[32px] lg:px-[40px] lg:py-[40px]`}
+        } py-[56px] lg:px-[80px] lg:py-[92px]`}
       >
-        <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[22px] lg:gap-[40px]">
+        <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-[22px] lg:gap-[40px]">
           <div className="flex flex-col justify-between gap-[10px] lg:flex-row lg:items-end lg:gap-[14px]">
             <h2 className="font-sans text-[32px] font-medium leading-[38px] tracking-[-1.1px] text-[#0B1226] lg:text-[48px] lg:leading-[56px] lg:tracking-[-1.6px]">
               Key{' '}
@@ -675,7 +675,7 @@ export function CaseStudyPage() {
                         isSingleOptimization
                           ? 'h-auto w-full object-contain'
                           : isMiriyam
-                            ? 'size-full object-fill lg:object-cover lg:object-top'
+                            ? 'size-full object-cover object-top'
                             : 'h-auto w-full object-contain lg:size-full lg:object-cover lg:object-top'
                       }
                     />

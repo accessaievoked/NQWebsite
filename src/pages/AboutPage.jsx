@@ -10,31 +10,46 @@ import {
 function StoreCollage() {
   return (
     <>
-      {/* Mobile Photo Collage (26:3637 — 350x300) */}
-      <div className="relative mx-auto h-[300px] w-[350px] max-w-full lg:hidden">
-        {ABOUT_HERO_DATA.collagePhotos.map((photo, index) =>
-          photo.mobileImage ? (
+      {/* Mobile Photo Collage (26:3637 — 350x300, non-overlapping 2-col grid) */}
+      <div className="relative mx-auto grid w-full max-w-[350px] grid-cols-[15fr_19fr] gap-[10px] lg:hidden">
+        {/* Left tall photo (150x230, offset 50px down) */}
+        <div
+          style={{ animationDelay: '0ms' }}
+          className="animate-nq-fade-up mt-[50px] h-[230px] w-full overflow-hidden rounded-[16px] border border-[#081a5c14] bg-white shadow-[0_6px_18px_rgba(8,26,92,0.06)] transition-transform duration-300 active:scale-[0.99]"
+        >
+          <img
+            src={ABOUT_HERO_DATA.collagePhotos[0].image}
+            alt={ABOUT_HERO_DATA.collagePhotos[0].name}
+            className="size-full object-cover"
+          />
+        </div>
+
+        {/* Right stacked pair (190x140 + 16px gap + 190x140) */}
+        <div className="flex flex-col gap-[16px]">
+          <div
+            style={{ animationDelay: '90ms' }}
+            className="animate-nq-fade-up h-[140px] w-full overflow-hidden rounded-[16px] border border-[#081a5c14] bg-white shadow-[0_6px_18px_rgba(8,26,92,0.06)] transition-transform duration-300 active:scale-[0.99]"
+          >
             <img
-              key={photo.id}
-              src={photo.mobileImage}
-              alt={photo.name}
-              style={{ animationDelay: `${index * 90}ms` }}
-              className={`animate-nq-fade-up absolute object-cover transition-transform duration-300 active:scale-[0.99] ${photo.mobilePos}`}
+              src={ABOUT_HERO_DATA.collagePhotos[1].image}
+              alt={ABOUT_HERO_DATA.collagePhotos[1].name}
+              className="size-full object-cover"
             />
-          ) : (
-            <div
-              key={photo.id}
-              style={{ animationDelay: `${index * 90}ms` }}
-              className={`animate-nq-fade-up absolute overflow-hidden border border-[#081a5c14] bg-white shadow-[0_6px_18px_rgba(8,26,92,0.06)] transition-transform duration-300 active:scale-[0.99] ${photo.mobilePos}`}
-            >
-              <img
-                src={photo.image}
-                alt={photo.name}
-                className="size-full object-cover"
-              />
-            </div>
-          ),
-        )}
+          </div>
+          <div
+            style={{ animationDelay: '180ms' }}
+            className="animate-nq-fade-up h-[140px] w-full overflow-hidden rounded-[16px] border border-[#081a5c14] bg-white shadow-[0_6px_18px_rgba(8,26,92,0.06)] transition-transform duration-300 active:scale-[0.99]"
+          >
+            <img
+              src={
+                ABOUT_HERO_DATA.collagePhotos[2].mobileImage ||
+                ABOUT_HERO_DATA.collagePhotos[2].image
+              }
+              alt={ABOUT_HERO_DATA.collagePhotos[2].name}
+              className="size-full object-cover"
+            />
+          </div>
+        </div>
 
         <div
           style={{ animationDelay: '260ms' }}
@@ -90,9 +105,9 @@ function RolesMarquee() {
   return (
     <section
       aria-label="Team roles"
-      className="flex h-[60px] w-full items-center overflow-hidden bg-[#071A5E] lg:h-auto lg:py-[24px]"
+      className="flex h-[60px] w-full items-center overflow-hidden bg-[#071A5E] lg:h-[152px] lg:py-[30px]"
     >
-      <div className="animate-nq-marquee flex w-max items-center gap-[28px] whitespace-nowrap hover:[animation-play-state:paused] lg:gap-[52px]">
+      <div className="animate-nq-marquee flex w-max items-center gap-[28px] whitespace-nowrap hover:[animation-play-state:paused] lg:gap-[64px]">
         {repeated.map((role, index) => {
           const isSerif = index % 2 === 1
           return (
@@ -134,7 +149,7 @@ export function AboutPage() {
           className="pointer-events-none absolute top-0 left-1/2 hidden h-[820px] w-full max-w-none -translate-x-1/2 object-cover lg:block"
         />
 
-        <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-[18px] px-[20px] pt-[112px] pb-[36px] lg:flex-row lg:items-center lg:justify-between lg:gap-[40px] lg:px-[40px] lg:pt-[124px] lg:pb-[48px]">
+        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col gap-[18px] px-[20px] pt-[112px] pb-[40px] lg:flex-row lg:items-center lg:justify-between lg:gap-[40px] lg:px-[80px] lg:pt-[156px] lg:pb-[67px]">
           <div className="flex w-full max-w-[680px] flex-col items-start gap-[18px] lg:gap-[26px] lg:pb-[40px]">
             <h1 className="animate-nq-fade-up font-sans text-[36px] font-medium leading-[41px] tracking-[-1.2px] text-[#0B1226] lg:text-[64px] lg:leading-[70px] lg:tracking-[-2.2px]">
               <span className="block">{ABOUT_HERO_DATA.headingLine1}</span>
@@ -176,8 +191,8 @@ export function AboutPage() {
       <RolesMarquee />
 
       {/* 3. Section / Our Story */}
-      <section className="w-full bg-white px-[20px] py-[48px] lg:px-[40px] lg:py-[64px]">
-        <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[26px] lg:flex-row lg:items-center lg:justify-between lg:gap-[64px]">
+      <section className="w-full bg-white px-[20px] py-[60px] lg:px-[80px] lg:py-[124px]">
+        <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-[26px] lg:flex-row lg:items-center lg:justify-between lg:gap-[64px]">
           {/* Mobile Heading above visual (26:3657 — 350x82, 2 lines) */}
           <h2 className="font-sans text-[35px] font-medium leading-[41px] tracking-[-1.1px] text-[#0B1226] lg:hidden">
             <span>{ABOUT_STORY_DATA.headingPrimary} </span>

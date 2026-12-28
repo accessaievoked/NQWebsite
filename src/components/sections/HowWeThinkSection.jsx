@@ -56,14 +56,14 @@ export function HowWeThinkSection() {
   return (
     <section
       id="how-we-think"
-      className="w-full scroll-mt-[84px] bg-white px-[20px] py-[32px] lg:scroll-mt-[100px] lg:px-[40px] lg:py-[32px]"
+      className="w-full scroll-mt-[84px] bg-white px-[20px] py-[64px] lg:scroll-mt-[100px] lg:px-[78px] lg:pt-[48px] lg:pb-[110px]"
     >
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[44px] lg:gap-[56px]">
+      <div className="mx-auto flex w-full max-w-[1281px] flex-col gap-[40px] lg:gap-[42px]">
         {/* Section Header (1:991 Desktop / 9:1783 Mobile) */}
-        <div className="mx-auto flex max-w-[660px] flex-col items-start gap-[12px] text-left lg:items-center lg:gap-[16px] lg:text-center">
-          <h2 className="font-sans text-[40px] font-medium leading-[42px] tracking-[-1.6px] text-[#0B1226] lg:text-[76px] lg:leading-[82px] lg:tracking-[-3.04px]">
+        <div className="mx-auto flex max-w-[660px] flex-col items-center gap-[12px] text-center lg:gap-[16px]">
+          <h2 className="font-sans text-[40px] font-medium leading-[42px] tracking-[-1.6px] text-[#0B1226] lg:text-[68px] lg:leading-[74px] lg:tracking-[-2.72px]">
             <span>{HOW_WE_THINK_DATA.headingPrimary} </span>
-            <span className="font-serif text-[42px] font-medium italic leading-[42px] tracking-[-0.42px] text-navy-800 lg:text-[80px] lg:leading-[82px] lg:tracking-[-0.8px]">
+            <span className="font-serif text-[42px] font-medium italic leading-[42px] tracking-[-0.42px] text-navy-800 lg:text-[72px] lg:leading-[74px] lg:tracking-[-0.72px]">
               {HOW_WE_THINK_DATA.headingAccent}
             </span>
           </h2>
@@ -87,7 +87,7 @@ export function HowWeThinkSection() {
                 toggleState()
               }
             }}
-            className="relative cursor-pointer overflow-hidden rounded-[22px] px-[24px] py-[32px] select-none lg:min-h-[430px] lg:rounded-[26px] lg:px-[56px] lg:py-[54px]"
+            className="relative cursor-pointer overflow-hidden rounded-[22px] px-[24px] py-[32px] select-none lg:min-h-[471px] lg:rounded-[26px] lg:px-[56px] lg:py-[54px]"
             style={{
               backgroundColor: '#041145',
               backgroundImage:
@@ -103,7 +103,7 @@ export function HowWeThinkSection() {
 
                 <div className="relative mt-[10px] inline-block">
                   <p
-                    className={`font-sans text-[19px] font-normal leading-[26px] tracking-[-0.38px] whitespace-nowrap transition-colors duration-700 ease-out sm:text-[26px] sm:leading-[34px] lg:text-[34px] lg:leading-[42px] lg:tracking-[-0.68px] ${
+                    className={`font-sans text-[19px] font-normal leading-[26px] tracking-[-0.38px] transition-colors duration-700 ease-out sm:text-[26px] sm:leading-[34px] lg:whitespace-nowrap lg:text-[34px] lg:leading-[42px] lg:tracking-[-0.68px] ${
                       isRealityVisible ? 'text-white/45' : 'text-white'
                     }`}
                   >
@@ -156,7 +156,7 @@ export function HowWeThinkSection() {
           </div>
 
           {/* Reasons Cards: Horizontal Scroll on Mobile (9:1794), 3-Column Grid on Desktop (1:999) */}
-          <div className="no-scrollbar -mx-[20px] flex snap-x snap-mandatory gap-[12px] overflow-x-auto px-[20px] pb-[4px] lg:mx-0 lg:grid lg:grid-cols-3 lg:items-start lg:gap-[20px] lg:overflow-visible lg:px-0 lg:pb-0">
+          <div className="no-scrollbar -mx-[20px] flex snap-x snap-mandatory scroll-pl-[20px] gap-[12px] overflow-x-auto px-[20px] pb-[4px] lg:mx-0 lg:grid lg:grid-cols-3 lg:items-start lg:gap-[20px] lg:overflow-visible lg:scroll-pl-0 lg:px-0 lg:pb-0">
             {HOW_WE_THINK_DATA.reasons.map((reason) => (
               <article
                 key={reason.id}

@@ -6,7 +6,7 @@ function MetricStrip() {
   return (
     <>
       {/* Mobile 2x2 Metric Grid */}
-      <div className="bg-nq-metric-strip mx-auto grid w-full max-w-[362px] grid-cols-2 aspect-[1.72] overflow-hidden rounded-[28px] md:hidden">
+      <div className="bg-nq-metric-strip grid w-full grid-cols-2 aspect-[1.72] overflow-hidden rounded-[28px] md:hidden">
         {OUR_WORK_DATA.metrics.map((metric, idx) => (
           <div
             key={metric.id}
@@ -76,11 +76,11 @@ export function OurWorkSection() {
   return (
     <section
       id="our-work"
-      className="w-full scroll-mt-[84px] bg-white px-[20px] py-[28px] md:px-[28px] lg:scroll-mt-[100px] lg:px-[40px] lg:py-[32px]"
+      className="w-full scroll-mt-[84px] bg-white px-[20px] pt-[72px] pb-[64px] md:px-[28px] lg:scroll-mt-[100px] lg:px-[80px] lg:py-[100px]"
     >
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[40px] md:gap-[48px]">
+      <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-[50px] md:gap-[58px]">
         {/* Section Header + Metrics wrapper */}
-        <div className="flex flex-col gap-[44px] md:gap-[56px]">
+        <div className="flex flex-col gap-[36px] md:gap-[58px]">
           <div className="flex flex-col items-center gap-[10px] text-center md:gap-[28px]">
             <h2 className="font-sans text-[40px] font-medium leading-[42px] tracking-[-1.6px] text-grey-900 md:text-[89px] md:leading-[100px] md:tracking-[-3.56px]">
               <span>{OUR_WORK_DATA.headingPrimary} </span>
@@ -196,15 +196,9 @@ export function OurWorkSection() {
                 </div>
 
                 <div className="flex shrink-0 flex-col items-end gap-[8px]">
-                  {item.results.map((result) => (
-                    <ResultPill
-                      key={result.label}
-                      variant={result.variant}
-                      size={result.variant === 'soft' ? 'md-soft' : 'md'}
-                    >
-                      {result.label}
-                    </ResultPill>
-                  ))}
+                  <ResultPill variant="primary" size="md">
+                    {item.slug ? 'View Case Study' : item.results[0].label}
+                  </ResultPill>
                 </div>
               </>
             )

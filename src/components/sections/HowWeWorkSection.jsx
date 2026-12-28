@@ -5,9 +5,9 @@ export function HowWeWorkSection() {
   return (
     <section
       id="how-we-work"
-      className="w-full scroll-mt-[84px] bg-white px-[20px] py-[32px] lg:scroll-mt-[100px] lg:px-[40px] lg:py-[32px]"
+      className="w-full scroll-mt-[84px] bg-white px-[20px] py-[64px] lg:scroll-mt-[100px] lg:px-[79px] lg:pt-[40px] lg:pb-[105px]"
     >
-      <div className="mx-auto flex w-full max-w-[1360px] flex-col gap-[32px] lg:gap-[56px]">
+      <div className="mx-auto flex w-full max-w-[1283px] flex-col gap-[26px] lg:gap-[72px]">
         {/* Section Header (1:879 Desktop / 9:1805 Mobile) */}
         <div className="flex items-end justify-between gap-[20px]">
           <h2 className="max-w-[190px] font-sans text-[38px] font-medium leading-[41px] tracking-[-1.52px] text-grey-900 lg:max-w-[820px] lg:text-[78px] lg:leading-[88px] lg:tracking-[-3.12px]">
@@ -40,11 +40,7 @@ export function HowWeWorkSection() {
             return (
               <div
                 key={step.number}
-                className={
-                  step.isHighlighted
-                    ? 'flex items-start gap-[14px] px-[14px] py-[16px]'
-                    : 'flex items-stretch gap-[14px]'
-                }
+                className="flex items-stretch gap-[14px]"
               >
                 <div className="flex w-[44px] shrink-0 flex-col items-center">
                   <div
@@ -64,11 +60,11 @@ export function HowWeWorkSection() {
                 <div
                   className={
                     step.isHighlighted
-                      ? 'flex flex-1 flex-col gap-[4px]'
+                      ? 'flex flex-1 flex-col gap-[4px] pt-[6px]'
                       : 'flex flex-1 flex-col gap-[4px] pt-[6px] pb-[22px]'
                   }
                 >
-                  <h3 className="font-sans text-[20px] font-semibold leading-[24px] tracking-[-0.4px] text-grey-900">
+                  <h3 className="font-sans text-[20px] font-medium leading-[24px] tracking-[-0.4px] text-grey-900">
                     {step.title}
                   </h3>
                   <p className="font-sans text-[14px] leading-[22px] text-grey-700">

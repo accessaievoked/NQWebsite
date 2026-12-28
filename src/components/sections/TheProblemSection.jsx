@@ -83,7 +83,7 @@ export function TheProblemSection() {
     <section
       id="the-problem"
       aria-label={THE_PROBLEM_DATA.sectionLabel}
-      className="relative w-full overflow-hidden bg-white px-[20px] py-[28px] lg:px-[40px] lg:py-[32px]"
+      className="relative w-full overflow-hidden bg-white px-[20px] pt-[72px] pb-[70px] lg:px-[81px] lg:pt-[69px] lg:pb-[118px]"
     >
       {/* Ambient sky-blue diagonal background wash matching Figma 1:813 / 9:1675 */}
       <div
@@ -104,7 +104,7 @@ export function TheProblemSection() {
         className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-[150px] bg-gradient-to-t from-white via-white/85 to-transparent"
       />
 
-      <div className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-[26px] lg:gap-[56px]">
+      <div className="relative z-10 mx-auto flex w-full max-w-[1200px] flex-col gap-[26px] lg:gap-[81px]">
         {/* Mobile Layout (9:1675): Headline + Staggered 4-Card Floating Collage */}
         <div className="flex flex-col gap-[26px] lg:hidden">
           <h2 className="font-sans text-[34px] font-normal leading-[38px] tracking-[-1.36px] text-[#060F30]">

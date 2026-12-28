@@ -11,13 +11,13 @@ import { HeroBadge } from '../ui/ResultPill'
 const ORBIT_PAUSE_MS = 1750
 const ORBIT_TRANSITION_MS = 750
 const ORBIT_SETTLE_MS = 850
-const MOBILE_STEP_DEG = 20
+const MOBILE_STEP_DEG = 22
 const CARD_COUNT = HERO_DATA.arcCards.length
 
 function getDesktopStepDeg(width) {
   if (width >= 1536) return 13.5
-  if (width >= 1280) return 11.5
-  return 8.5
+  if (width >= 1280) return 12.5
+  return 9.5
 }
 
 function getCardSlot(index, step, phase) {
@@ -168,8 +168,8 @@ export function HeroSection() {
         className="pointer-events-none absolute top-0 left-1/2 hidden h-[640px] w-[1440px] max-w-none -translate-x-1/2 object-cover lg:block lg:h-[980px] lg:w-full"
       />
 
-      <div className="relative z-10 mx-auto flex max-w-[1440px] flex-col items-center px-[20px] pt-[128px] pb-[20px] lg:px-[40px] lg:pt-[164px] lg:pb-[18px]">
-        <div className="flex flex-col items-center gap-[16px] lg:gap-[26px]">
+      <div className="relative z-10 mx-auto flex max-w-[1440px] flex-col items-center px-[20px] pt-[150px] pb-[20px] lg:px-[40px] lg:pt-[188px] lg:pb-[18px]">
+        <div className="flex flex-col items-center gap-[18px] lg:gap-[30px]">
           <HeroBadge>{HERO_DATA.badge}</HeroBadge>
 
           <h1 className="flex flex-col items-center text-center">
@@ -205,15 +205,15 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Mobile Hero Store Arc (12:1573 — concentric 1120px curve + 140x180 cards at 20deg step) */}
-      <div className="relative z-10 h-[278px] w-full overflow-hidden lg:hidden">
+      {/* Mobile Hero Store Arc (12:1573 — concentric 1120px curve + 140x180 cards with top edge gap) */}
+      <div className="relative z-10 h-[286px] w-full overflow-hidden lg:hidden">
         <img
           src={heroStoreCurve}
           alt=""
           aria-hidden="true"
           width={2800}
           height={2800}
-          className="pointer-events-none absolute top-[30px] left-1/2 size-[1120px] max-w-none -translate-x-1/2"
+          className="pointer-events-none absolute top-[18px] left-1/2 size-[1120px] max-w-none -translate-x-1/2"
         />
         {HERO_DATA.arcCards.map((card, index) => {
           const slot = getCardSlot(index, orbit.step, orbit.phase)
@@ -230,14 +230,14 @@ export function HeroSection() {
               key={card.id}
               style={{
                 transform: `rotate(${angleDeg}deg)`,
-                transformOrigin: '70px 560px',
+                transformOrigin: '70px 538px',
                 transition: isSnapping
                   ? 'none'
                   : `transform ${ORBIT_TRANSITION_MS}ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease`,
                 opacity: isHiddenEdge ? 0 : 1,
                 zIndex: isCenter ? 10 : 1,
               }}
-              className="absolute top-[30px] left-1/2 ml-[-70px] h-[180px] w-[140px] will-change-transform"
+              className="absolute top-[40px] left-1/2 ml-[-70px] h-[180px] w-[140px] will-change-transform"
             >
               <ArcStoreCard card={card} compact />
             </div>
