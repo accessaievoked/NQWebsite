@@ -6,10 +6,12 @@ import {
   Routes,
   useLocation,
 } from 'react-router-dom'
+import { SeoHead } from './components/seo/SeoHead'
 import { CursorFollower } from './components/ui/CursorFollower'
 import { AboutPage } from './pages/AboutPage'
 import { CaseStudyPage } from './pages/CaseStudyPage'
 import { HomePage } from './pages/HomePage'
+import { NotFoundPage } from './pages/NotFoundPage'
 import { NQPulsePage } from './pages/NQPulsePage'
 import { OutreachPolicyPage } from './pages/OutreachPolicyPage'
 import { PluginsPage } from './pages/PluginsPage'
@@ -54,10 +56,11 @@ function ScrollManager() {
   return null
 }
 
-function App() {
+export function AppRoutes() {
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <>
       <CursorFollower />
+      <SeoHead />
       <ScrollManager />
       <Routes>
         <Route path="/" element={<HomePage />} />
@@ -72,8 +75,16 @@ function App() {
         />
         <Route path="/case-studies/:slug" element={<CaseStudyPage />} />
         <Route path="/case-study/:slug" element={<CaseStudyPage />} />
-        <Route path="*" element={<HomePage />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
+    </>
+  )
+}
+
+function App() {
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <AppRoutes />
     </BrowserRouter>
   )
 }
