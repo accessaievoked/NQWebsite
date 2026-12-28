@@ -1,0 +1,20 @@
+# Next Quarter (NXTQTR)
+
+> Next Quarter (NXTQTR) is a Shopify CRO and development agency in India that helps eCommerce brands increase conversion rate through analytics, UI/UX design, A/B testing, and custom Shopify engineering.
+
+## Key Pages
+- [Home](https://nxtqtr.com/): Overview of Next Quarter's 15-day Shopify CRO pilots, verified client results, and end-to-end CRO workflow.
+- [Services](https://nxtqtr.com/services): Five core services — CRO and revenue diagnosis, Shopify UI/UX design, theme and custom app development, A/B testing, and speed/SEO optimisation.
+- [NQ Pulse](https://nxtqtr.com/nq-pulse): Daily Shopify monitoring for funnel leaks, Core Web Vitals page speed, and live A/B experiments.
+- [Plugins](https://nxtqtr.com/plugins): Conversion-focused Shopify apps — NQ Wishlist, NQ Review, NQ Shoppable, NQ Notify Me, NQ Judgeme, and NQ Loyalty.
+- [About](https://nxtqtr.com/about): The team of analysts, growth specialists, strategists, designers, and Shopify developers behind Next Quarter.
+
+## Verified Client Case Studies
+- [Miriyam Case Study](https://nxtqtr.com/case-studies/miriyam): +30% conversion rate, +69% orders, +8% site speed in a 15-day CRO pilot.
+- [Claura Case Study](https://nxtqtr.com/case-studies/claura): +21% conversion rate, +6% average order value, +8% site speed in a 15-day CRO pilot.
+- [Masculino Latino Case Study](https://nxtqtr.com/case-studies/masculino): +12% conversion rate and +19% cart-to-checkout rate.
+- [Mrja Case Study](https://nxtqtr.com/case-studies/mrja): International shopping UX, currency switching, and capture optimization.
+
+## Contact
+- Website: https://nxtqtr.com/
+- Email: hello@nxtqtr.com
